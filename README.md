@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Jinny.
 
-<!--
-**Jinny-collab/Jinny-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Development · Web Technologies · Embedded Systems
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Interested in software engineering, algorithms, and building applications.
+
+## Technologies & Tools
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![micro:bit](https://img.shields.io/badge/micro%3Abit-00A9E0?style=flat-square)
+
+## Areas of Interest
+
+- Software Engineering
+- Data Structures & Algorithms
+- Artificial Intelligence
+- Embedded Systems & IoT
+
+## Projects
+
+- [ALL라 — Quiz Template](https://github.com/Jinny-collab/ALLa-Korean-Quiz-Template-)
+- [HOLOSUGI — Elderly Safety Monitoring System](https://github.com/Jinny-collab/Movement-Detector)
+
+## Currently Learning
+
+- Python
+- Git & Version Control
+- Software Design
