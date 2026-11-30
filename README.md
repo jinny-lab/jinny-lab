@@ -24,7 +24,7 @@ I am 16 year old high school student interested in software engineering, algorit
 
 ## Projects
 
-- [ALL라 — Quiz Template](https://github.com/jinny-lab/alla-quiz-template)
+- [History Quiz Template](https://github.com/jinny-lab/history-quiz-template)
 - [HOLOSUGI — Elderly Safety Monitoring System](https://github.com/jinny-lab/elderly-safety-system)
 
 ## Currently Learning
