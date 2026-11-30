@@ -4,7 +4,7 @@ Software Development · Web Technologies · Embedded Systems
 
 ## About
 
-I am 16 year old high school student interested in software engineering, algorithms, and building applications.
+I am high school student interested in software engineering, algorithms, and building applications.
 
 ## Technologies & Tools
 
