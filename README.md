@@ -24,8 +24,8 @@ Interested in software engineering, algorithms, and building applications.
 
 ## Projects
 
-- [ALL라 — Quiz Template](https://github.com/Jinny-collab/ALLa-Korean-Quiz-Template-)
-- [HOLOSUGI — Elderly Safety Monitoring System](https://github.com/Jinny-collab/Movement-Detector)
+- [ALL라 — Quiz Template](https://github.com/jinny-lab/ALLa-Korean-Quiz-Template-)
+- [HOLOSUGI — Elderly Safety Monitoring System](https://github.com/jinny-lab/Movement-Detector)
 
 ## Currently Learning
 
